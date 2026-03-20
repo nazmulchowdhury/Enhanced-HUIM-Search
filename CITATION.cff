@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: Enhanced Search Strategies for High Utility Itemset Discovery in Large Datasets
+message: If you use this repository, please cite the original research paper and this repository.
+type: software
+authors:
+
+* family-names: Nazmul
+  given-names: Md Nazmul Alam Chowdhury
+  date-released: 2026
+  repository-code: https://github.com/nazmulchowdhury/Enhanced-HUIM-Search
+  license: MIT
+
